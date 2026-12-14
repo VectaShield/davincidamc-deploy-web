@@ -11,55 +11,55 @@
   ],
   "_auto": "Auto-refreshed hourly by scripts/refresh-videos.mjs. Hand-edited \"note\" text is preserved by video id; \"views\" is re-pulled from TikTok (monotonic: never decreases). New/removed videos ship immediately; view-count-only changes are written at most every 6 hours to limit deploy churn. _lastRefresh records the last successful write.",
   "_lastRefresh": {
-    "at": "2026-12-13T20:18:27.490Z"
+    "at": "2026-12-14T09:08:25.918Z"
   },
   "videos": [
     {
       "url": "https://www.tiktok.com/@davinci_damc/video/7718534585042095390",
       "date": "2026-12-12",
-      "views": 1039,
+      "views": 1111,
       "note": ""
     },
     {
       "url": "https://www.tiktok.com/@davinci_damc/video/7715227336852917535",
       "date": "2026-12-03",
-      "views": 2323,
+      "views": 2366,
       "note": "*1 wheel up"
     },
     {
       "url": "https://www.tiktok.com/@davinci_damc/video/7704029423460273439",
       "date": "2026-11-03",
-      "views": 4058,
+      "views": 4080,
       "note": "70 degrees in Michigan"
     },
     {
       "url": "https://www.tiktok.com/@davinci_damc/video/7698841140971228446",
       "date": "2026-10-20",
-      "views": 1029,
+      "views": 1030,
       "note": "New lid who did"
     },
     {
       "url": "https://www.tiktok.com/@davinci_damc/video/7693221433459117343",
       "date": "2026-10-05",
-      "views": 4983,
+      "views": 4984,
       "note": "October 11th The Moto Legion presents… H2"
     },
     {
       "url": "https://www.tiktok.com/@davinci_damc/video/7690236121569119519",
       "date": "2026-09-27",
-      "views": 1062,
+      "views": 1064,
       "note": "Free will ridez x DTB"
     },
     {
       "url": "https://www.tiktok.com/@davinci_damc/video/7690235812377660703",
       "date": "2026-09-27",
-      "views": 1119,
+      "views": 1120,
       "note": "Free will ridez x DTB"
     },
     {
       "url": "https://www.tiktok.com/@davinci_damc/video/7687613147095518494",
       "date": "2026-09-20",
-      "views": 1309,
+      "views": 1310,
       "note": "The Super Moto Show - Import Expo. The Moto Legion. H2 🌸 @𝓜…"
     },
     {
