@@ -11,37 +11,37 @@
   ],
   "_auto": "Auto-refreshed hourly by scripts/refresh-videos.mjs. Hand-edited \"note\" text is preserved by video id; \"views\" is re-pulled from TikTok (monotonic: never decreases). New/removed videos ship immediately; view-count-only changes are written at most every 6 hours to limit deploy churn. _lastRefresh records the last successful write.",
   "_lastRefresh": {
-    "at": "2026-12-18T07:09:39.195Z"
+    "at": "2026-12-18T19:14:18.865Z"
   },
   "videos": [
     {
       "url": "https://www.tiktok.com/@davinci_damc/video/7718534585042095390",
       "date": "2026-12-12",
-      "views": 1316,
+      "views": 1328,
       "note": ""
     },
     {
       "url": "https://www.tiktok.com/@davinci_damc/video/7715227336852917535",
       "date": "2026-12-03",
-      "views": 2619,
+      "views": 2641,
       "note": "*1 wheel up"
     },
     {
       "url": "https://www.tiktok.com/@davinci_damc/video/7704029423460273439",
       "date": "2026-11-03",
-      "views": 4180,
+      "views": 4192,
       "note": "70 degrees in Michigan"
     },
     {
       "url": "https://www.tiktok.com/@davinci_damc/video/7698841140971228446",
       "date": "2026-10-20",
-      "views": 1069,
+      "views": 1073,
       "note": "New lid who did"
     },
     {
       "url": "https://www.tiktok.com/@davinci_damc/video/7693221433459117343",
       "date": "2026-10-05",
-      "views": 5038,
+      "views": 5041,
       "note": "October 11th The Moto Legion presents… H2"
     },
     {
