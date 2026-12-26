@@ -11,25 +11,25 @@
   ],
   "_auto": "Auto-refreshed hourly by scripts/refresh-videos.mjs. Hand-edited \"note\" text is preserved by video id; \"views\" is re-pulled from TikTok (monotonic: never decreases). New/removed videos ship immediately; view-count-only changes are written at most every 6 hours to limit deploy churn. _lastRefresh records the last successful write.",
   "_lastRefresh": {
-    "at": "2026-12-26T09:00:23.376Z"
+    "at": "2026-12-26T15:52:46.269Z"
   },
   "videos": [
     {
       "url": "https://www.tiktok.com/@davinci_damc/video/7718534585042095390",
       "date": "2026-12-12",
-      "views": 1519,
+      "views": 1525,
       "note": ""
     },
     {
       "url": "https://www.tiktok.com/@davinci_damc/video/7715227336852917535",
       "date": "2026-12-03",
-      "views": 2969,
+      "views": 2980,
       "note": "*1 wheel up"
     },
     {
       "url": "https://www.tiktok.com/@davinci_damc/video/7704029423460273439",
       "date": "2026-11-03",
-      "views": 4297,
+      "views": 4299,
       "note": "70 degrees in Michigan"
     },
     {
@@ -41,7 +41,7 @@
     {
       "url": "https://www.tiktok.com/@davinci_damc/video/7693221433459117343",
       "date": "2026-10-05",
-      "views": 5143,
+      "views": 5145,
       "note": "October 11th The Moto Legion presents… H2"
     },
     {
@@ -53,7 +53,7 @@
     {
       "url": "https://www.tiktok.com/@davinci_damc/video/7690235812377660703",
       "date": "2026-09-27",
-      "views": 1182,
+      "views": 1183,
       "note": "Free will ridez x DTB"
     },
     {
